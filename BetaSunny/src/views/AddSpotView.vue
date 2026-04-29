@@ -1,13 +1,13 @@
 <script setup lang="ts">
 import FormSpot from "@/components/organisms/FormSpot.vue";
-import { useSpots } from "@/composables/spot/useSpot.ts";
 import { useRouter } from "vue-router";
 import type { SpotRequest } from "@/type/spot.ts";
 import {ref} from "vue";
+import {useSpotStore} from "@/stores/useSpotStore.ts";
 // import { Mountain } from 'lucide-vue-next';
 
 const router = useRouter();
-const { addSpot } = useSpots();
+const { addSpot } = useSpotStore();
 const currentAzimut = ref(0);
 
 const handleAzimutUpdate = (newValue: number) => {

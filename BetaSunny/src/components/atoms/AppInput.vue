@@ -40,6 +40,7 @@ watch(model, (newValue) => {
     v-model="model"
     :type="type"
     :placeholder="placeholder"
+    step="any"
     :min="min"
     :max="max"
     class="w-full px-4 py-2 rounded-lg border transition-all duration-200 outline-none focus:ring-2"

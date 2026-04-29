@@ -8,7 +8,7 @@ const filteredRoutes = computed(() => {
 </script>
 
 <template>
-  <header class="bg-white border-b border-slate-200 shadow-sm sticky top-0 z-50">
+  <header class="bg-white border-b border-slate-200 shadow-sm sticky top-0 z-1200">
     <div class="container mx-auto px-4 h-16 flex items-center justify-between">
       <router-link to="/" class="flex items-center gap-2 group">
         <span class="text-2xl group-hover:scale-110 transition-transform">☀️</span>
